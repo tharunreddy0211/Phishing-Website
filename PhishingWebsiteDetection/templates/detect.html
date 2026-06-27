@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Phishing Detection Tool</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    min-height:100vh;
+    background: linear-gradient(120deg,#1e3c72,#2a5298);
+    color:white;
+}
+
+/* Top section */
+.header-section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+/* URL box */
+.scan-box{
+    background:white;
+    color:black;
+    padding:30px;
+    border-radius:10px;
+}
+
+/* feature cards */
+.feature-card{
+    background:rgba(255,255,255,0.1);
+    border:none;
+    border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container-fluid">
+
+<!-- HEADER -->
+<div class="header-section">
+
+<h1>🔐 Phishing Website Detection Tool</h1>
+
+<p>
+Analyze websites using Machine Learning and Cybersecurity techniques
+to detect phishing attacks.
+</p>
+
+</div>
+
+
+<!-- URL INPUT -->
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<div class="scan-box shadow">
+
+<form action="/predict" method="POST">
+
+<div class="input-group mb-3">
+
+<input
+type="text"
+name="url"
+class="form-control"
+placeholder="Enter website URL (https://example.com)"
+required>
+
+<button class="btn btn-success">
+🔍 Scan Website
+</button>
+
+</div>
+
+</form>
+
+<div class="text-center">
+
+<a href="/" class="btn btn-outline-primary m-2"> Home</a>
+
+<a href="/dashboard" class="btn btn-outline-dark m-2">📊 Dashboard</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- FEATURES -->
+<div class="container mt-5">
+
+<h3 class="text-center mb-4">Detection Features</h3>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="card feature-card p-3">
+<h5>🧠 Machine Learning</h5>
+<p>Random Forest model trained on phishing datasets to classify URLs.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card feature-card p-3">
+<h5>🔍 URL Feature Analysis</h5>
+<p>Examines URL length, subdomains, entropy, and suspicious patterns.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card feature-card p-3">
+<h5>🛡 Cybersecurity Checks</h5>
+<p>Detects phishing keywords, suspicious domains, and IP-based URLs.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- FOOTER -->
+<div class="text-center mt-5 mb-3">
+
+<p>Phishing Detection System | Machine Learning + Cybersecurity Project</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
